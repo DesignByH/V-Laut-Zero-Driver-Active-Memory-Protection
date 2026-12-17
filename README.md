@@ -1,5 +1,9 @@
 # `< O—π >` V-Laut: Zero-Driver Active Memory Protection for Windows
 
+![V-Laut — Pre-Registered Reproducible Study · Page 1](study/PRE_REGISTERED_RING3_VAULT_STUDY.png)
+
+<sub>Full 2-page study: <a href="study/PRE_REGISTERED_RING3_VAULT_STUDY.pdf">PDF</a> · <a href="study/PRE_REGISTERED_RING3_VAULT_STUDY_PAGE2.png">Page 2</a></sub>
+
 A standalone **black-box challenge** release (Windows x64, `Ring-3`) of an active-memory vault plus a reproducible security test suite engineered to keep **Local AI Models & PC Games intact** without kernel drivers, DRM stutter, or packed-binary heuristics. The vault implementation source is intentionally withheld; reviewers exercise and attack the shipped prebuilt binaries.
 
 > **Vetted Windows CNG + Post-Quantum Safe:** `V-Laut` delegates all symmetric cryptography exclusively to **Windows CNG (`bcrypt.dll`)**: `AES-256-CTR`, `HMAC-SHA256`, `SHA-256` (`BCryptHash` / `BCryptEncrypt`), and `BCryptGenRandom` — `0` hand-rolled symmetric primitives and `0` RSA/ECC (`128`-bit Grover post-quantum margin, immune to Shor's algorithm; verified against FIPS 180-4, RFC 4231, and NIST SP 800-38A KATs). Published deliverables carry independently verifiable **NIST Level-5 Triple-PQ signatures** (`ML-DSA-87` + `SLH-DSA-SHAKE-256s` + `Ed25519` over `SHA3-256`).

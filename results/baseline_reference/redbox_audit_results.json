@@ -1,0 +1,24 @@
+{
+  "schema": "RING3_VAULT_REDBOX_AUDIT_V2",
+  "execution_mode": "CPU_ONLY_ZERO_GPU",
+  "target_exe_sha256": "88cfa1099acc14f83840d348ddf605beead7a7f838c42c099389c55e5798c40b",
+  "harness_exe_sha256": "190c0f503d5dc75f609013941ac13e8babf34efc50fafdfd74e9949663ad7c04",
+  "wall_ms": 1510.5736,
+  "in_scope_vectors_total": 10,
+  "in_scope_vectors_passed": 10,
+  "boundary_control_exposed": true,
+  "verdict": "PASS_WITH_HONEST_BOUNDARIES",
+  "vectors": [
+    {"id":"V01","name":"Direct ReadProcessMemory Scan","scope":"in_scope","status":"DEFENDED","unprotected_hits":1,"hardened_open_err":5,"hardened_hits":0},
+    {"id":"V02","name":"MiniDumpWriteDump Full Memory","scope":"in_scope","status":"DEFENDED","unprotected_hits":1,"crypto_only_dump_hits":0,"hardened_dump_err":5},
+    {"id":"V03","name":"Owner WRITE_DAC Escalation (No S-1-3-4 vs S-1-3-4)","scope":"in_scope","status":"DEFENDED","no_s134_initial_err":5,"no_s134_bypass_succeeded":true,"s134_write_dac_err":5},
+    {"id":"V04","name":"Thread Snapshot & Context Hijack","scope":"in_scope","status":"DEFENDED","threads_total":4,"threads_blocked":4,"threads_exposed":0},
+    {"id":"V05","name":"Remote Process Write / Thread Injection","scope":"in_scope","status":"DEFENDED","open_err":5},
+    {"id":"V06","name":"Unhardened Live-RAM Multi-Snapshot Scraping","scope":"in_scope","status":"DEFENDED","snapshots":20,"mb_scraped":5.3008,"flag_hits_32b":0,"slice_hits_8b":0,"bank_entropy_bpb":7.996156,"bank_bytes_sampled":51200},
+    {"id":"V07","name":"Active-Slot 1-Bit Write Malleability","scope":"in_scope","status":"DEFENDED","unchecked_silent_corrupt":true,"active_mac_blocked":true,"rotate_fail_closed":true},
+    {"id":"V08","name":"Sealed Ciphertext/EtM 1-Bit Tamper","scope":"in_scope","status":"DEFENDED","trials":100,"rejected":100},
+    {"id":"V09","name":"RDTSCP Dudect Constant-Time Compare","scope":"in_scope","status":"DEFENDED","samples":20000,"raw_t":0.1545,"trimmed_t":-0.1112},
+    {"id":"V10","name":"Post-Teardown Forensic Wipe Residue","scope":"in_scope","status":"DEFENDED","dead_nz_bytes":0},
+    {"id":"V11","name":"Malicious Parent CREATE_SUSPENDED Pre-Init Race","scope":"out_of_scope_boundary","status":"BOUNDARY_EXPOSED","parent_vm_query_pre_init":true}
+  ]
+}

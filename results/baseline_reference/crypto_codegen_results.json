@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "hc1_active_mac_fail_closed": {
+    "single_shot": {
+      "pre_rotate_mac_failed": true,
+      "pre_rotate_verify_accepted": false,
+      "rotate_succeeded": false,
+      "active_after_rotate_fail": false,
+      "post_rotate_verify_accepted": false,
+      "post_rotate_unchecked_read_ok": false,
+      "teardown_nz_bytes": 0
+    },
+    "multi_trial": {
+      "trials": 100,
+      "trials_rotate_returned_false": 100,
+      "trials_laundered_mac_ok": 0,
+      "trials_active_after_fail": 0,
+      "trials_unchecked_read_leaked": 0,
+      "trials_nonzero_teardown": 0
+    }
+  },
+  "hc2_domain_separation_and_disjointness": {
+    "trials": 1000,
+    "rot_base_exact_matches_mask_seed": 11,
+    "r_step_exact_matches_mask_seed": 32,
+    "salt_base_exact_matches_mask_seed": 0,
+    "gamma_exact_matches_mask_seed": 0,
+    "all_138b_exact_matches": 0,
+    "mean_k1_k3_138b_agreement_pct": 50.0043,
+    "mask_seed_eq_active_mac_key": 0,
+    "mask_seed_eq_chaff_key": 0,
+    "chaff_key_eq_active_mac_key": 0,
+    "mean_k3_k4_bit_agreement_pct": 49.9543,
+    "mean_k2_k4_bit_agreement_pct": 49.9262,
+    "seal_enc_eq_mac_key": 0,
+    "seal_v2_roundtrip_ok_of_100": 100,
+    "seal_v2_tamper_rejected_of_100": 100,
+    "consecutive_chaff_bank_collisions_of_100": 0
+  },
+  "hc3_struct_layout": {
+    "k_lanes": 32,
+    "k_bank_bytes": 256
+  },
+  "hc5_zero_heap_and_32_lane_space": {
+    "hmac_sha256_33b_heap_alloc_calls": 0,
+    "hmac_sha256_33b_heap_alloc_bytes": 0,
+    "derive_step_schedule_heap_alloc_calls": 0,
+    "derive_step_schedule_heap_alloc_bytes": 0,
+    "init_from_sealed_heap_alloc_calls": 0,
+    "init_from_sealed_heap_alloc_bytes": 0,
+    "rotate_epoch_heap_alloc_calls": 0,
+    "rotate_epoch_heap_alloc_bytes": 0,
+    "verify_guess_ct_heap_alloc_calls": 0,
+    "verify_guess_ct_heap_alloc_bytes": 0,
+    "affine_pairs_per_slot": 512,
+    "distinct_4word_placements_per_slot": 512,
+    "all_injective_4word_placements": 863040,
+    "slot_perm_coverage_pct": 0.059325,
+    "joint_reachable_ab_schedules": 245760
+  },
+  "hc6_static_pe_and_rdata_scan": {
+    "file_opened": true,
+    "pe_valid": true,
+    "pe_total_bytes": 188928,
+    "rdata_found": true,
+    "rdata_raw_offset": 125440,
+    "rdata_raw_size": 51200,
+    "rdata_rva": 131072,
+    "rdata_non_empty_bytes": 29218,
+    "plaintext_flag_prefix_hits": 0,
+    "xor_0x00_to_0xFF_flag_prefix_hits": 0,
+    "xor_0x00_to_0xFF_ascii_32b_flag_hits": 0,
+    "xor_0x00_to_0xFF_expected_secret_hits": 0,
+    "high_entropy_32b_blocks_non_sha_rdata": 112,
+    "scan_ms": 38.2768
+  }
+}

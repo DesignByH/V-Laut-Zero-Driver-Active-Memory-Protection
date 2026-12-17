@@ -1,0 +1,5 @@
+# CPU-only Python dependencies to reproduce study/PRE_REGISTERED_RING3_VAULT_STUDY.{pdf,png,md}
+# Verified stack (Python 3.10+ / 3.14, 0% GPU): matplotlib >= 3.8
+matplotlib==3.11.2
+numpy==2.5.4
+pillow==13.0.0

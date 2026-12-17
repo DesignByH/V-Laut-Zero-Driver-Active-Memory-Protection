@@ -1,0 +1,112 @@
+{
+  "ok": true,
+  "v2_params": {
+    "kLanes": 32,
+    "kBankBytes": 256,
+    "kWords": 4
+  },
+  "hm1": {
+    "mode": "crypto-only",
+    "expected_ephemeral_sha256": "873dd16a752e1407fa104fada465747a9c5f2d65d711487b55ba753434ee117c",
+    "open_ok": true,
+    "open_err": 0,
+    "snapshot_attempts": 1,
+    "regions_captured": 17,
+    "bytes_scanned": 274432,
+    "structural_candidates": 1,
+    "cur_bank_recovered": 0,
+    "epoch_recovered": 3,
+    "hmac_verified": true,
+    "sha256_match": true,
+    "recovered_ok": true,
+    "elapsed_ms": 0.3442,
+    "recovered_sha256": "873dd16a752e1407fa104fada465747a9c5f2d65d711487b55ba753434ee117c"
+  },
+  "hm2": {
+    "mode": "crypto-only_same_snapshot_step_root",
+    "hmac_verified": true,
+    "sha256_match": true,
+    "recovered_ok": true,
+    "recovered_sha256": "873dd16a752e1407fa104fada465747a9c5f2d65d711487b55ba753434ee117c"
+  },
+  "hm3": {
+    "mode": "hardened",
+    "open_ok": false,
+    "open_err": 5,
+    "bytes_scanned": 0,
+    "recovered_ok": false,
+    "elapsed_ms": 0.0055,
+    "minidump_vmread_open_ok": false,
+    "minidump_vmread_open_err": 5,
+    "minidump_qlim_open_ok": true,
+    "minidump_qlim_open_err": 0,
+    "minidump_qlim_write_ok": false,
+    "minidump_qlim_write_err": 2147942405,
+    "right_probes": [
+      {
+        "right": "PROCESS_VM_READ",
+        "mask": "0x00000010",
+        "open_ok": false,
+        "open_err": 5
+      },
+      {
+        "right": "PROCESS_VM_READ|PROCESS_QUERY_LIMITED_INFORMATION",
+        "mask": "0x00001010",
+        "open_ok": false,
+        "open_err": 5
+      },
+      {
+        "right": "PROCESS_QUERY_INFORMATION",
+        "mask": "0x00000400",
+        "open_ok": false,
+        "open_err": 5
+      },
+      {
+        "right": "PROCESS_DUP_HANDLE",
+        "mask": "0x00000040",
+        "open_ok": false,
+        "open_err": 5
+      },
+      {
+        "right": "PROCESS_TERMINATE",
+        "mask": "0x00000001",
+        "open_ok": false,
+        "open_err": 5
+      },
+      {
+        "right": "PROCESS_ALL_ACCESS",
+        "mask": "0x001fffff",
+        "open_ok": false,
+        "open_err": 5
+      },
+      {
+        "right": "PROCESS_QUERY_LIMITED_INFORMATION",
+        "mask": "0x00001000",
+        "open_ok": true,
+        "open_err": 0
+      }
+    ]
+  },
+  "hm4": {
+    "init_ok": true,
+    "banks_locked_after_init": true,
+    "verify_guess_ok": true,
+    "stack_window_bytes": 4096,
+    "stack_nonzero_bytes": 344,
+    "active_mac_key_residue_found": false,
+    "active_mac_key_offset_below_ret": 0,
+    "mask_seed_residue_found": false,
+    "mask_seed_offset_below_ret": 0,
+    "schedule_8b_slice_hits": 0,
+    "teardown_dead_nz_bytes": 0,
+    "banks_locked_after_teardown": false,
+    "active_after_teardown": false,
+    "eh_init_ok": true,
+    "eh_rotate_ok": true,
+    "eh_exception_caught": true,
+    "eh_exception_code": "0xe000beef",
+    "eh_dead_nz_bytes": 0,
+    "eh_active_after": false,
+    "eh_banks_locked_after": false
+  }
+}

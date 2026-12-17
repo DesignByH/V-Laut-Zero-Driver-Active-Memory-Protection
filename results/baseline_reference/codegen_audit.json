@@ -1,0 +1,20 @@
+{
+  "schema": "RING3_VAULT_CODEGEN_AUDIT_V1",
+  "compiler": "MSVC x64 /std:c++20 /O2 /MT /EHsc /W4 /FAcs",
+  "crypto_backend": "Windows CNG (bcrypt.dll: AES-256-CTR, HMAC-SHA256, SHA-256, BCryptGenRandom)",
+  "kat_verified": true,
+  "kat_vectors": [
+    "FIPS 180-4 SHA-256('abc')",
+    "RFC 4231 Test Case 2 HMAC-SHA256('Jefe', 'what do ya want for nothing?')",
+    "NIST SP 800-38A F.5.5 CTR-AES256.Encrypt Block 1"
+  ],
+  "rvo_unwiped_step_schedule_temps": 0,
+  "dse_eliminated_scratch_wipes": 0,
+  "verify_guess_ct_secret_dependent_branches": 0,
+  "verify_guess_ct_sete_al_emitted": true,
+  "functions": {
+    "init_from_sealed": { "dollar_t_temps": 0, "wipe_or_barrier_refs": 19 },
+    "rotate_epoch": { "dollar_t_temps": 0, "wipe_or_barrier_refs": 11 },
+    "verify_guess_ct": { "dollar_t_temps": 0, "wipe_or_barrier_refs": 4, "sete_al_count": 1 }
+  }
+}

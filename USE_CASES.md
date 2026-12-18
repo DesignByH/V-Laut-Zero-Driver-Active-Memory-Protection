@@ -7,7 +7,7 @@
 ## 1. Post-Quantum & Cryptographic Profile (Important Distinction)
 
 - **Inside the Active-Memory Vault (prebuilt challenge binary):**
-  - Uses **`256`-bit symmetric cryptography exclusively**, implemented via vetted **Windows CNG (`bcrypt.dll`)** system primitives: `AES-256-CTR` (`BCryptEncrypt` ECB+CTR), `HMAC-SHA256`, `SHA-256` (`BCryptHash`), and `BCryptGenRandom` (`enc_key`, `mac_key`, `step_root`, `mask_seed`, `chaff_key`), verified at startup self-test against FIPS 180-4, RFC 4231, and NIST SP 800-38A Known-Answer Tests (`0` hand-rolled symmetric primitives).
+  - Uses **`256`-bit symmetric cryptography exclusively**, implemented via vetted **Windows CNG (`bcrypt.dll`)** system primitives: `AES-256-CTR` (`BCryptEncrypt` ECB+CTR), `HMAC-SHA256`, `SHA-256` (`BCryptHash`), and `BCryptGenRandom` (sourcing five domain-separated subkeys), verified at startup self-test against FIPS 180-4, RFC 4231, and NIST SP 800-38A Known-Answer Tests (`0` hand-rolled symmetric primitives).
   - **Zero RSA and zero ECC** inside the vault — completely immune to Shor's quantum algorithm.
   - Retains a **`128`-bit post-quantum security margin** against Grover's algorithm (NIST standard post-quantum safety floor for symmetric primitives).
 - **On Published Study, Source & Release Deliverables (`.pq_seal.json`):**

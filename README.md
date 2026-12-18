@@ -1,5 +1,7 @@
 # `< O—π >` V-Laut: Zero-Driver Active Memory Protection for Windows
 
+[![DOI](https://zenodo.org/badge/1501336477.svg)](https://zenodo.org/badge/latestdoi/1501336477)
+
 ![V-Laut — Pre-Registered Reproducible Study · Page 1](study/PRE_REGISTERED_RING3_VAULT_STUDY.png)
 
 <sub>Full 2-page study: <a href="study/PRE_REGISTERED_RING3_VAULT_STUDY.pdf">PDF</a> · <a href="study/PRE_REGISTERED_RING3_VAULT_STUDY_PAGE2.png">Page 2</a></sub>
